@@ -1,0 +1,52 @@
+{
+  "mode": "ember",
+  "profile": "quick",
+  "seed": 42,
+  "data_dir": "data/ember2018",
+  "trees": 400,
+  "sizes": {
+    "n_train_balanced": 20000,
+    "n_fit": 16000,
+    "n_val": 4000,
+    "n_test": 10000,
+    "test_malware": 5059,
+    "test_benign": 4941
+  },
+  "models": [
+    "logistic_regression",
+    "random_forest",
+    "xgboost",
+    "lightgbm",
+    "mlp"
+  ],
+  "timing": {
+    "logistic_regression": {
+      "train_seconds": 3.291733699996257,
+      "ms_per_sample": 0.008556819998193532
+    },
+    "random_forest": {
+      "train_seconds": 10.425169100024505,
+      "ms_per_sample": 0.019627839999157005
+    },
+    "xgboost": {
+      "train_seconds": 66.13541859999532,
+      "ms_per_sample": 0.00493197999894619
+    },
+    "lightgbm": {
+      "train_seconds": 21.091710099979537,
+      "ms_per_sample": 0.013079369999468326
+    },
+    "mlp": {
+      "train_seconds": 43.984966600022744,
+      "ms_per_sample": 0.012781589999212884
+    }
+  },
+  "library_versions": {
+    "python": "3.12.6",
+    "numpy": "2.5.5",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.4.1"
+  }
+}

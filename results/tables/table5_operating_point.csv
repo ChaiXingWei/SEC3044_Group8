@@ -1,0 +1,6 @@
+model,T_block,val_fpr,test_fpr,test_detection_rate,test_precision,train_seconds,ms_per_sample,mode
+Logistic Regression,0.9975394010543823,0.01,0.0196,0.2421,0.9266,3.29,0.0086,ember
+Random Forest,0.7467777777777778,0.01,0.0142,0.6966,0.9805,10.43,0.0196,ember
+XGBoost,0.8729931712150574,0.01,0.0221,0.8646,0.9757,66.14,0.0049,ember
+LightGBM,0.9465613017828145,0.01,0.0164,0.8419,0.9813,21.09,0.0131,ember
+MLP,0.9999477863311768,0.01,0.0162,0.6772,0.9772,43.98,0.0128,ember

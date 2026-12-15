@@ -1,0 +1,27 @@
+{
+  "logistic_regression": {
+    "block": 0.9975394010543823,
+    "review": 0.8375141024589539,
+    "mode": "ember"
+  },
+  "random_forest": {
+    "block": 0.7467777777777778,
+    "review": 0.5895555555555555,
+    "mode": "ember"
+  },
+  "xgboost": {
+    "block": 0.8729931712150574,
+    "review": 0.5472312569618225,
+    "mode": "ember"
+  },
+  "lightgbm": {
+    "block": 0.9465613017828145,
+    "review": 0.49925661904585295,
+    "mode": "ember"
+  },
+  "mlp": {
+    "block": 0.9999477863311768,
+    "review": 0.8258282542228699,
+    "mode": "ember"
+  }
+}

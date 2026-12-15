@@ -1,0 +1,15 @@
+# datasets and binaries - never commit (large; samples/ may hold executables)
+data/
+samples/
+quarantine/
+
+# large generated feature matrix (~130 MB for the quick profile; > GitHub's 100 MB limit).
+# Figures, tables, JSON and models in results/ stay committable.
+results/data_eval.npz
+
+# python / environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
